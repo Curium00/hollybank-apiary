@@ -3,7 +3,7 @@
 
 def mite_percentage(mites, bees):
     """Mites per 100 bees, to one decimal place."""
-    return round(mites / bees, 1)
+    return round(mites / bees * 100, 1)
 
 
 def needs_treatment(mites, bees, threshold=3.0):
